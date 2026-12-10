@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 专属定制演示中心</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: radial-gradient(circle at 50% 0%, #1d284d 0%, #0b1022 72%);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      width: 100%;
+      max-width: 390px;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(18px);
+      padding: 28px 22px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 11.5px;
+      color: #ffd36e;
+      background: rgba(255, 211, 110, 0.14);
+      border: 1px solid rgba(255, 211, 110, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+    h1 {
+      margin: 14px 0 8px;
+      font-size: 22px;
+    }
+    p {
+      margin: 0 0 22px;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.72);
+      line-height: 1.6;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    a {
+      display: block;
+      text-decoration: none;
+      padding: 14px 16px;
+      border-radius: 14px;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #161824;
+      background: linear-gradient(135deg, #ffd36e, #ff8da8);
+    }
+    a.alt {
+      color: #ffffff;
+      background: rgba(122, 162, 255, 0.22);
+      border: 1px solid rgba(122, 162, 255, 0.45);
+    }
+    .tip {
+      margin-top: 18px;
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.45);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="tag">2027 · 互动定制样品</span>
+    <h1>专属 H5 体验入口</h1>
+    <p>如果是已下单的专属定制，请直接打开卖家发给你的完整隐私链接；也可以先点下方体验演示样品。</p>
+    <div class="links">
+      <a class="alt" href="./01-mock-phone-demo.html">📱 体验 1：推的模拟手机（密码 0830）</a>
+      <a href="./02-secret-game-demo.html">🎆 体验 2：加密跨年密信（暗号 奶茶）</a>
+    </div>
+    <div class="tip">仅供个人娱乐纪念</div>
+  </main>
+</body>
+</html>
